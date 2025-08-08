@@ -1,0 +1,5 @@
+fastapi
+aio_pika
+uvicorn
+prometheus_client
+httpx 
